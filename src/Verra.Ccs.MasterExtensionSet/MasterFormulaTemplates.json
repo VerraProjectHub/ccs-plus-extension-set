@@ -1,39 +1,6 @@
 {
   "masterFormulaTemplates": [
     {
-      "id": "Equation-0",
-      "module": "VM0049",
-      "version": "1.0",
-      "name": "VM0049 Carbon Capture and Storage - Carbon Dioxide Removal",
-      "description": "This template is used to calculate the net carbon dioxide removal (CDR) from the atmosphere by a carbon capture and storage (CCS) project, discount factor for conservativeness calculated in Equation 19.",
-      "documentation": "inherited",
-      "dataSchemaOrType": "verra.ccs.extensionSet.DoubleValue",
-      "dataExample": "{ \"value\": 0, \"uOM\": \"tonnes\" }",
-      "formula": "ERy = (BEy - PEy - LEy) x (1 - DF)",
-      "masterVariableTemplates": [
-        {
-          "id": "BEy",
-          "module": "VM0049",
-          "version": "1.0"
-        },
-        {
-          "id": "PEy",
-          "module": "VM0049",
-          "version": "1.0"
-        },
-        {
-          "id": "LEy",
-          "module": "VM0049",
-          "version": "1.0"
-        },
-        {
-          "id": "DF",
-          "module": "VM0049",
-          "version": "1.0"
-        }
-      ]
-    },
-    {
       "id": "Equation-1",
       "module": "VM0049",
       "version": "1.0",
