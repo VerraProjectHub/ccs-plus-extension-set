@@ -336,18 +336,24 @@ message CheckpointNonConformanceMitigationResponse{
 
 //message definitions for CalculateErr errors
 message CalculateFailErrorsRequest{
-  string processed_claim_id = 1;
-  string monitoring_report_id = 2;
-  string data_type = 3; //the object type if you want to deserialize the json Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
-  string json_data = 4; //the contents of the json data for the error response, e.g., Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
-  string comment = 5;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_report_id = 3;
+  string data_type = 4; //the object type if you want to deserialize the json Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
+  string json_data = 5; //the contents of the json data for the error response, e.g., Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
+  string comment = 6;
 }
 
 message CalculateFailErrorsResponse{
-  string processed_claim_id = 1;
-  string monitoring_report_id = 2;
-  repeated VariableAdjusted variables_adjusted = 3;
-  string comment = 4;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_report_id = 3;
+  repeated VariableAdjusted variables_adjusted = 4;
+  string comment = 5;
 }
 
 message VariableAdjusted{
@@ -360,32 +366,44 @@ message VariableAdjusted{
 
 //message for CalculationSucceedAdjustments
 message CalculationSucceedAdjustmentRequest{
-  string processed_claim_id = 1;
-  string monitoring_report_id = 2;
-  double supplier_calculated_quantity = 3;
-  double registry_calculated_quantity = 4;
-  int32 percent_margin_of_error_setting = 5;
-  string comment = 6;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_report_id = 3;
+  double supplier_calculated_quantity = 4;
+  double registry_calculated_quantity = 5;
+  int32 percent_margin_of_error_setting = 6;
+  string comment = 7;
 }
 
 message CalculationSucceedAdjustmentResponse{
-  string processed_claim_id = 1;
-  string monitoring_report_id = 2;
-  repeated VariableAdjusted variables_adjusted = 3;
-  string comment = 4;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_report_id = 3;
+  repeated VariableAdjusted variables_adjusted = 4;
+  string comment = 5;
 }
 
 //message for VerificationReportInitialization
 message VerificationReportInitializedRequest{
-  string processed_claim_id = 1;
-  string monitoring_Report_id = 2;
-  string comment = 3;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_Report_id = 3;
+  string comment = 4;
 }
 
 message VerificationReportInitializedResponse{
-  string processed_claim_id = 1;
-  string monitoring_Report_id = 2;
-  string comment = 3;
+  oneof issuance_target{
+    string processed_claim_id = 1; //the claim id assigned to the impact claim
+    string claim_group_id = 2; //the claim group id assigned to the impact claim
+  }
+  string monitoring_Report_id = 3;
+  string comment = 4;
 }
 
 

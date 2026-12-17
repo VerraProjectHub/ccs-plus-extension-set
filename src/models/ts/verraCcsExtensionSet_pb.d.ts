@@ -1240,8 +1240,15 @@ export namespace CheckpointNonConformanceMitigationResponse {
 }
 
 export class CalculateFailErrorsRequest extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1255,6 +1262,7 @@ export class CalculateFailErrorsRequest extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): CalculateFailErrorsRequest.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): CalculateFailErrorsRequest.AsObject;
   static toObject(includeInstance: boolean, msg: CalculateFailErrorsRequest): CalculateFailErrorsRequest.AsObject;
@@ -1268,16 +1276,30 @@ export class CalculateFailErrorsRequest extends jspb.Message {
 export namespace CalculateFailErrorsRequest {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     dataType: string,
     jsonData: string,
     comment: string,
   }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
+  }
 }
 
 export class CalculateFailErrorsResponse extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1290,6 +1312,7 @@ export class CalculateFailErrorsResponse extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): CalculateFailErrorsResponse.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): CalculateFailErrorsResponse.AsObject;
   static toObject(includeInstance: boolean, msg: CalculateFailErrorsResponse): CalculateFailErrorsResponse.AsObject;
@@ -1303,9 +1326,16 @@ export class CalculateFailErrorsResponse extends jspb.Message {
 export namespace CalculateFailErrorsResponse {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     variablesAdjustedList: Array<VariableAdjusted.AsObject>,
     comment: string,
+  }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
   }
 }
 
@@ -1346,8 +1376,15 @@ export namespace VariableAdjusted {
 }
 
 export class CalculationSucceedAdjustmentRequest extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1364,6 +1401,7 @@ export class CalculationSucceedAdjustmentRequest extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): CalculationSucceedAdjustmentRequest.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): CalculationSucceedAdjustmentRequest.AsObject;
   static toObject(includeInstance: boolean, msg: CalculationSucceedAdjustmentRequest): CalculationSucceedAdjustmentRequest.AsObject;
@@ -1377,17 +1415,31 @@ export class CalculationSucceedAdjustmentRequest extends jspb.Message {
 export namespace CalculationSucceedAdjustmentRequest {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     supplierCalculatedQuantity: number,
     registryCalculatedQuantity: number,
     percentMarginOfErrorSetting: number,
     comment: string,
   }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
+  }
 }
 
 export class CalculationSucceedAdjustmentResponse extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1400,6 +1452,7 @@ export class CalculationSucceedAdjustmentResponse extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): CalculationSucceedAdjustmentResponse.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): CalculationSucceedAdjustmentResponse.AsObject;
   static toObject(includeInstance: boolean, msg: CalculationSucceedAdjustmentResponse): CalculationSucceedAdjustmentResponse.AsObject;
@@ -1413,15 +1466,29 @@ export class CalculationSucceedAdjustmentResponse extends jspb.Message {
 export namespace CalculationSucceedAdjustmentResponse {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     variablesAdjustedList: Array<VariableAdjusted.AsObject>,
     comment: string,
   }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
+  }
 }
 
 export class VerificationReportInitializedRequest extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1429,6 +1496,7 @@ export class VerificationReportInitializedRequest extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): VerificationReportInitializedRequest.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): VerificationReportInitializedRequest.AsObject;
   static toObject(includeInstance: boolean, msg: VerificationReportInitializedRequest): VerificationReportInitializedRequest.AsObject;
@@ -1442,14 +1510,28 @@ export class VerificationReportInitializedRequest extends jspb.Message {
 export namespace VerificationReportInitializedRequest {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     comment: string,
+  }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
   }
 }
 
 export class VerificationReportInitializedResponse extends jspb.Message {
+  hasProcessedClaimId(): boolean;
+  clearProcessedClaimId(): void;
   getProcessedClaimId(): string;
   setProcessedClaimId(value: string): void;
+
+  hasClaimGroupId(): boolean;
+  clearClaimGroupId(): void;
+  getClaimGroupId(): string;
+  setClaimGroupId(value: string): void;
 
   getMonitoringReportId(): string;
   setMonitoringReportId(value: string): void;
@@ -1457,6 +1539,7 @@ export class VerificationReportInitializedResponse extends jspb.Message {
   getComment(): string;
   setComment(value: string): void;
 
+  getIssuanceTargetCase(): VerificationReportInitializedResponse.IssuanceTargetCase;
   serializeBinary(): Uint8Array;
   toObject(includeInstance?: boolean): VerificationReportInitializedResponse.AsObject;
   static toObject(includeInstance: boolean, msg: VerificationReportInitializedResponse): VerificationReportInitializedResponse.AsObject;
@@ -1470,8 +1553,15 @@ export class VerificationReportInitializedResponse extends jspb.Message {
 export namespace VerificationReportInitializedResponse {
   export type AsObject = {
     processedClaimId: string,
+    claimGroupId: string,
     monitoringReportId: string,
     comment: string,
+  }
+
+  export enum IssuanceTargetCase {
+    ISSUANCE_TARGET_NOT_SET = 0,
+    PROCESSED_CLAIM_ID = 1,
+    CLAIM_GROUP_ID = 2,
   }
 }
 

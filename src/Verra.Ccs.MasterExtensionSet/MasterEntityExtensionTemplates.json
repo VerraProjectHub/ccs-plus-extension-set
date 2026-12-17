@@ -136,7 +136,7 @@
         "version": "1.0.0",
         "description": "This extension is used to track the status of a processed claim's submission through the Verra reporting and issuance lifecycle.",
         "documentation": "",
-        "extensionContext": "ProcessedClaim",
+        "extensionContext": "ProcessedClaimOrClaimGroup",
         "dataSchemaOrType": "Ecs.Tools.Verra.Ccs.Reporting.Model.Api.VerraClaimTracking",
         "dataExample": "{}",
         "modules": [
@@ -149,7 +149,7 @@
       "version": "1.0.0",
       "description": "This extension is used to record the Monitoring Report submitted for the Processed Claim.",
       "documentation": "",
-      "extensionContext": "ProcessedClaim",
+      "extensionContext": "ProcessedClaimOrClaimGroup",
       "dataSchemaOrType": "Ecs.Tools.Verra.Ccs.Reporting.Model.Api.Responses.MonitoringReportResponse",
       "dataExample": "{}",
       "modules": [
@@ -162,7 +162,7 @@
       "version": "1.0.0",
       "description": "This extension is used to record the Verification Report submitted for the Processed Claim.",
       "documentation": "",
-      "extensionContext": "ProcessedClaim",
+      "extensionContext": "ProcessedClaimOrClaimGroup",
       "dataSchemaOrType": "Ecs.Tools.Verra.Ccs.Reporting.Model.Api.Responses.VerificationReportResponse",
       "dataExample": "{}",
       "modules": [
@@ -175,7 +175,7 @@
       "version": "1.0.0",
       "description": "This extension is used to record the calculation results returned by the Verra DMRV API.",
       "documentation": "",
-      "extensionContext": "ProcessedClaim",
+      "extensionContext": "ProcessedClaimOrClaimGroup",
       "dataSchemaOrType": "Ecs.Tools.Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse",
       "dataExample": "{}",
       "modules": [
@@ -188,7 +188,7 @@
       "version": "1.0.0",
       "description": "This extension is used to record the Verra credit issuance metadata.",
       "documentation": "",
-      "extensionContext": "ProcessedClaim",
+      "extensionContext": "ProcessedClaimOrClaimGroup",
       "dataSchemaOrType": "Ecs.Tools.Verra.Ccs.Reporting.Model.Api.Responses.CreditIssuanceResponse",
       "dataExample": "{}",
       "modules": [

@@ -130,118 +130,125 @@ namespace Verra.Ccs.ExtensionSet {
             "b25SZXNwb25zZRIXCg9pbXBhY3RfY2xhaW1faWQYASABKAkSFQoNY2hlY2tw",
             "b2ludF9pZBgCIAEoCRIbChNjaGVja3BvaW50X2RlZmVycmVkGAMgASgIElgK",
             "C21pdGlnYXRpb25zGAQgAygLMkMudmVycmEuY2NzLmV4dGVuc2lvblNldC5D",
-            "aGVja3BvaW50Tm9uQ29uZm9ybWFuY2VFeGNlcHRpb25NaXRpZ2F0aW9uIo0B",
-            "ChpDYWxjdWxhdGVGYWlsRXJyb3JzUmVxdWVzdBIaChJwcm9jZXNzZWRfY2xh",
-            "aW1faWQYASABKAkSHAoUbW9uaXRvcmluZ19yZXBvcnRfaWQYAiABKAkSEQoJ",
-            "ZGF0YV90eXBlGAMgASgJEhEKCWpzb25fZGF0YRgEIAEoCRIPCgdjb21tZW50",
-            "GAUgASgJIq4BChtDYWxjdWxhdGVGYWlsRXJyb3JzUmVzcG9uc2USGgoScHJv",
-            "Y2Vzc2VkX2NsYWltX2lkGAEgASgJEhwKFG1vbml0b3JpbmdfcmVwb3J0X2lk",
-            "GAIgASgJEkQKEnZhcmlhYmxlc19hZGp1c3RlZBgDIAMoCzIoLnZlcnJhLmNj",
-            "cy5leHRlbnNpb25TZXQuVmFyaWFibGVBZGp1c3RlZBIPCgdjb21tZW50GAQg",
-            "ASgJIokBChBWYXJpYWJsZUFkanVzdGVkEh4KFmNoZWNrcG9pbnRfdmFyaWFi",
-            "bGVfaWQYASABKAkSEwoLdGVtcGxhdGVfaWQYAiABKAkSGAoQdGVtcGxhdGVf",
-            "dmVyc2lvbhgDIAEoCRIVCg11cGRhdGVkX3ZhbHVlGAQgASgJEg8KB2NvbW1l",
-            "bnQYBSABKAki5QEKI0NhbGN1bGF0aW9uU3VjY2VlZEFkanVzdG1lbnRSZXF1",
-            "ZXN0EhoKEnByb2Nlc3NlZF9jbGFpbV9pZBgBIAEoCRIcChRtb25pdG9yaW5n",
-            "X3JlcG9ydF9pZBgCIAEoCRIkChxzdXBwbGllcl9jYWxjdWxhdGVkX3F1YW50",
-            "aXR5GAMgASgBEiQKHHJlZ2lzdHJ5X2NhbGN1bGF0ZWRfcXVhbnRpdHkYBCAB",
-            "KAESJwofcGVyY2VudF9tYXJnaW5fb2ZfZXJyb3Jfc2V0dGluZxgFIAEoBRIP",
-            "Cgdjb21tZW50GAYgASgJIrcBCiRDYWxjdWxhdGlvblN1Y2NlZWRBZGp1c3Rt",
-            "ZW50UmVzcG9uc2USGgoScHJvY2Vzc2VkX2NsYWltX2lkGAEgASgJEhwKFG1v",
-            "bml0b3JpbmdfcmVwb3J0X2lkGAIgASgJEkQKEnZhcmlhYmxlc19hZGp1c3Rl",
-            "ZBgDIAMoCzIoLnZlcnJhLmNjcy5leHRlbnNpb25TZXQuVmFyaWFibGVBZGp1",
-            "c3RlZBIPCgdjb21tZW50GAQgASgJInEKJFZlcmlmaWNhdGlvblJlcG9ydElu",
-            "aXRpYWxpemVkUmVxdWVzdBIaChJwcm9jZXNzZWRfY2xhaW1faWQYASABKAkS",
-            "HAoUbW9uaXRvcmluZ19SZXBvcnRfaWQYAiABKAkSDwoHY29tbWVudBgDIAEo",
-            "CSJyCiVWZXJpZmljYXRpb25SZXBvcnRJbml0aWFsaXplZFJlc3BvbnNlEhoK",
-            "EnByb2Nlc3NlZF9jbGFpbV9pZBgBIAEoCRIcChRtb25pdG9yaW5nX1JlcG9y",
-            "dF9pZBgCIAEoCRIPCgdjb21tZW50GAMgASgJIoMBCg1WTTAwNDlPcHRpb25z",
-            "EkwKFmNvMl9tZWFzdXJlbWVudF9vcHRpb24YASABKA4yLC52ZXJyYS5jY3Mu",
-            "ZXh0ZW5zaW9uU2V0LkNPMk1lYXN1cmVtZW50T3B0aW9uEiQKHElzTWFzc0Zy",
-            "YWN0aW9uT2ZDbzJBdmFpbGFibGUYAiABKAgiKwoOVk1EMDA1Nk9wdGlvbnMS",
-            "GQoRdXNlc19mb3NzaWxfZnVlbHMYASABKAgiRgoOVk1EMDA1N09wdGlvbnMS",
-            "GQoRdXNlc19mb3NzaWxfZnVlbHMYASABKAgSGQoRZGlyZWN0X21vbml0b3Jp",
-            "bmcYAiABKAgi2QMKDlZNRDAwNThPcHRpb25zEnMKKmludGVudGlvbmFsX2Rp",
-            "c2NoYXJnZV9tZWFzdXJlbWVudF9hcHByb2FjaBgBIAEoDjI/LnZlcnJhLmNj",
-            "cy5leHRlbnNpb25TZXQuSW50ZW50aW9uYWxEaXNjaGFyZ2VNZWFzdXJlbWVu",
-            "dEFwcHJvYWNoEmYKMGludGVudGlvbmFsX3N1cmZhY2VfZGlzY2hhcmdlX21l",
-            "YXN1cmVtZW50X29wdGlvbhgCIAEoDjIsLnZlcnJhLmNjcy5leHRlbnNpb25T",
-            "ZXQuQ08yTWVhc3VyZW1lbnRPcHRpb24SaQozaW50ZW50aW9uYWxfc3Vic3Vy",
-            "ZmFjZV9kaXNjaGFyZ2VfbWVhc3VyZW1lbnRfb3B0aW9uGAMgASgOMiwudmVy",
-            "cmEuY2NzLmV4dGVuc2lvblNldC5DTzJNZWFzdXJlbWVudE9wdGlvbhJ/Ci91",
-            "bmludGVudGlvbmFsX3N1cmZhY2VfZGlzY2hhcmdlX2VtaXNzaW9uX3NvdXJj",
-            "ZRgEIAEoDjJGLnZlcnJhLmNjcy5leHRlbnNpb25TZXQuRW1pc3Npb25Tb3Vy",
-            "Y2VGb3JVbmludGVudGlvbmFsU3VyZmFjZURpc2NoYXJnZSKYAQoOVk1EMDA1",
-            "OU9wdGlvbnMShQEKNGNhbGN1bGF0aW5nX2xlYWthZ2VfZnJvbV9iaW9tYXNz",
-            "X2N1bHRpdmF0aW9uX29wdGlvbnMYASABKA4yRy52ZXJyYS5jY3MuZXh0ZW5z",
-            "aW9uU2V0LkNhbGN1bGF0aW5nTGVha2FnZUZyb21CaW9tYXNzQ3VsdGl2YXRp",
-            "b25PcHRpb25zIogBCg1WVDAwMTNPcHRpb25zEncKLWFsbG9jYXRlX3Byb2pl",
-            "Y3RfYW5kX2xlYWthZ2VfZW1pc3Npb25fb3B0aW9ucxgBIAEoDjJALnZlcnJh",
-            "LmNjcy5leHRlbnNpb25TZXQuQWxsb2NhdGVQcm9qZWN0QW5kTGVha2FnZUVt",
-            "aXNzaW9uT3B0aW9ucyKQBwoXVmFyaWFibGVUZW1wbGF0ZU9wdGlvbnMSVgog",
-            "YXBwbGllc19mb3JfY28yX21lYXN1cmVtZW50X3R5cGUYASABKA4yLC52ZXJy",
-            "YS5jY3MuZXh0ZW5zaW9uU2V0LkNPMk1lYXN1cmVtZW50T3B0aW9uEiMKG2Fw",
-            "cGxpZXNfZm9yX2Zvc3NpbF9mdWVsX3VzZRgCIAEoCBIjCht0cmFuc3BvcnRf",
-            "ZGlyZWN0X21vbml0b3JpbmcYAyABKAgSewoyc3RvcmFnZV9pbnRlbnRpb25h",
-            "bF9kaXNjaGFyZ2VfbWVhc3VyZW1lbnRfYXBwcm9hY2gYBCABKA4yPy52ZXJy",
-            "YS5jY3MuZXh0ZW5zaW9uU2V0LkludGVudGlvbmFsRGlzY2hhcmdlTWVhc3Vy",
-            "ZW1lbnRBcHByb2FjaBJnCjFzdG9yYWdlX3N1cmZhY2VfaW50ZW50aW9uYWxf",
-            "ZGlzY2hhcmdlX21lYXN1cmVtZW50GAUgASgOMiwudmVycmEuY2NzLmV4dGVu",
-            "c2lvblNldC5DTzJNZWFzdXJlbWVudE9wdGlvbhJqCjRzdG9yYWdlX3N1YnN1",
-            "cmZhY2VfaW50ZW50aW9uYWxfZGlzY2hhcmdlX21lYXN1cmVtZW50GAYgASgO",
-            "MiwudmVycmEuY2NzLmV4dGVuc2lvblNldC5DTzJNZWFzdXJlbWVudE9wdGlv",
-            "bhKHAQo3c3RvcmFnZV91bmludGVudGlvbmFsX3N1cmZhY2VfZGlzY2hhcmdl",
-            "X2VtaXNzaW9uX3NvdXJjZRgHIAEoDjJGLnZlcnJhLmNjcy5leHRlbnNpb25T",
-            "ZXQuRW1pc3Npb25Tb3VyY2VGb3JVbmludGVudGlvbmFsU3VyZmFjZURpc2No",
-            "YXJnZRJ+Ci1iZWNjc19iaW9tYXNzX2N1bHRpdmF0aW9uX2xlYWthZ2VfY2Fs",
-            "Y3VsYXRpb24YCCABKA4yRy52ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LkNhbGN1",
-            "bGF0aW5nTGVha2FnZUZyb21CaW9tYXNzQ3VsdGl2YXRpb25PcHRpb25zEncK",
-            "LXZ0MDAxM19hbGxvY2F0ZV9wcm9qZWN0X2FuZF9sZWFrYWdlX2VtaXNzaW9u",
-            "cxgJIAEoDjJALnZlcnJhLmNjcy5leHRlbnNpb25TZXQuQWxsb2NhdGVQcm9q",
-            "ZWN0QW5kTGVha2FnZUVtaXNzaW9uT3B0aW9ucyLdAwoMVmVycmFQcm9qZWN0",
-            "EgoKAmlkGAEgASgJEhYKDnByb2plY3RfbnVtYmVyGAIgASgJEhIKCnByb2pl",
-            "Y3RfaWQYAyABKAkSEgoKYWNjb3VudF9pZBgEIAEoCRIaChJwcm9qZWN0X3By",
-            "b3BvbmVudHMYBSADKAkSGQoRc3RhbmRhcmRfdGVtcGxhdGUYBiABKAkSHgoW",
-            "c3RhbmRhcmRfdGVtcGxhdGVfbmFtZRgHIAEoCRIiChptZXRob2RvbG9neV90",
-            "ZW1wbGF0ZV90aXRsZRgIIAEoCRIcChRtZXRob2RvbG9neV90ZW1wbGF0ZRgJ",
-            "IAEoCRIeChZtb25pdG9yaW5nX3JlcG9ydF9uYW1lGAogASgJEhkKEXN1Ym1p",
-            "c3Npb25fc3RhdHVzGAsgASgJEhQKDHByb2plY3RfbmFtZRgMIAEoCRI1Ci1m",
-            "ZXRjaF9wcm9qZWN0X2JvdW5kYXJ5X2Zyb21fY2FsY3VsYXRpb25faW5wdXQY",
-            "DSABKAgSJAocZXN0aW1hdGVkX3Byb2plY3Rfc3RhcnRfZGF0ZRgOIAEoCRI6",
-            "Cglsb2NhdGlvbnMYDyADKAsyJy52ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LlBy",
-            "b2plY3RMb2NhdGlvbiLrAQoPUHJvamVjdExvY2F0aW9uEhgKEHByb2plY3Rf",
-            "aW5zdGFuY2UYASABKAkSDwoHY291bnRyeRgCIAEoCRIMCgRjaXR5GAMgASgJ",
-            "EhYKDnN0YXRlX3Byb3ZpbmNlGAQgASgJEhQKDGxhdGl0dWRlX2RfZBgFIAEo",
-            "CRIVCg1sb25naXR1ZGVfZF9kGAYgASgJEhYKDmxhdGl0dWRlX2RfbV9zGAcg",
-            "ASgJEhcKD2xvbmdpdHVkZV9kX21fcxgIIAEoCRIWCg5hY3Jlc19oZWN0YXJl",
-            "cxgJIAEoCRIRCglhcmVhX3VuaXQYCiABKAkihgEKH1ZlcnJhUmVnaXN0cnlB",
-            "Z2VudENvbmZpZ3VyYXRpb24SKgoidGhyZXNob2xkX2Zvcl9tYXJnaW5fb2Zf",
-            "ZGlmZmVyZW5jZRgBIAEoBRIRCgljbGllbnRfaWQYAiABKAkSDQoFc2NvcGUY",
-            "AyABKAkSFQoNY2FsbF9iYWNrX3VybBgEIAEoCSqhAQoIRnVlbFR5cGUSCwoH",
-            "VU5LTk9XThAAEg8KC05BVFVSQUxfR0FTEAESCgoGRElFU0VMEAISDAoIR0FT",
-            "T0xJTkUQAxIICgRDT0FMEAQSCwoHQklPTUFTUxAFEg0KCUJSSU5FX0dBUxAG",
-            "Eg8KC0VMRUNUUklDSVRZEAcSBwoDS09IEAgSCQoFQ2FDTzMQCRIHCgNDYU8Q",
-            "ChIJCgVPVEhFUhAyKkQKDEVtaXNzaW9uVHlwZRIZChVFTUlTU0lPTl9UWVBF",
-            "X1VOS05PV04QABIHCgNDTzIQARIHCgNDSDQQAhIHCgNOMk8QAypLChlWZXJp",
-            "ZmljYXRpb25FeGNlcHRpb25UeXBlEhMKD0xFREdFUl9WQVJJQUJMRRAAEhkK",
-            "FURBVEFfUEFDS0FHRV9WQVJJQUJMRRABKnEKFENPMk1lYXN1cmVtZW50T3B0",
-            "aW9uEhIKDk5PVF9BUFBMSUNBQkxFEAASDQoJTUFTU19GTE9XEAESEwoPVk9M",
-            "VU1FVFJJQ19GTE9XEAISIQodQk9USF9NQVNTX0FORF9WT0xVTUVUUklDX0ZM",
-            "T1cQAyrQAQonSW50ZW50aW9uYWxEaXNjaGFyZ2VNZWFzdXJlbWVudEFwcHJv",
-            "YWNoEhUKEUlTX05PVF9BUFBMSUNBQkxFEAASGgoWTUVBU1VSRU1FTlRfT0Zf",
-            "VkVOVElORxABEjYKMkVTVElNQVRJT05fT0ZfU1VSRkFDRV9WRU5USU5HX0ZP",
-            "Ul9JU09MQVRFRF9WT0xVTUVTEAISOgo2RVNUSU1BVElPTl9PRl9TVVJGQUNF",
-            "X1ZFTlRJTkdfRk9SX05PTl9JU09MQVRFRF9WT0xVTUVTEAMqfwouRW1pc3Np",
-            "b25Tb3VyY2VGb3JVbmludGVudGlvbmFsU3VyZmFjZURpc2NoYXJnZRIQCgxE",
-            "T0VTTlRfQVBQTFkQABIWChJGVUdJVElWRV9FTUlTU0lPTlMQARIZChVSVVBU",
-            "VVJFX09SX0xJTkVfQlJFQUsQAhIICgRCT1RIEAMqkgEKL0NhbGN1bGF0aW5n",
-            "TGVha2FnZUZyb21CaW9tYXNzQ3VsdGl2YXRpb25PcHRpb25zEgwKCE5PVF9V",
-            "U0VEEAASEQoNREVGQVVMVF9WQUxVRRABEh0KGUVNQk9ESUVEX0VNSVNTSU9O",
-            "U19GQUNUT1IQAhIfChtDQUxDVUxBVEVfTEVBS0FHRV9FTUlTU0lPTlMQAypz",
-            "CihBbGxvY2F0ZVByb2plY3RBbmRMZWFrYWdlRW1pc3Npb25PcHRpb25zEhIK",
-            "DkRPRVNfTk9UX0FQUExZEAASGgoWRElGRkVSRU5USUFUSU9OX01FVEhPRBAB",
-            "EhcKE01BU1NfQkFMQU5DRV9NRVRIT0QQAkIzChZ2ZXJyYS5jY3MuZXh0ZW5z",
-            "aW9uU2V0UAGqAhZWZXJyYS5DY3MuRXh0ZW5zaW9uU2V0YgZwcm90bzM="));
+            "aGVja3BvaW50Tm9uQ29uZm9ybWFuY2VFeGNlcHRpb25NaXRpZ2F0aW9uIrwB",
+            "ChpDYWxjdWxhdGVGYWlsRXJyb3JzUmVxdWVzdBIcChJwcm9jZXNzZWRfY2xh",
+            "aW1faWQYASABKAlIABIYCg5jbGFpbV9ncm91cF9pZBgCIAEoCUgAEhwKFG1v",
+            "bml0b3JpbmdfcmVwb3J0X2lkGAMgASgJEhEKCWRhdGFfdHlwZRgEIAEoCRIR",
+            "Cglqc29uX2RhdGEYBSABKAkSDwoHY29tbWVudBgGIAEoCUIRCg9pc3N1YW5j",
+            "ZV90YXJnZXQi3QEKG0NhbGN1bGF0ZUZhaWxFcnJvcnNSZXNwb25zZRIcChJw",
+            "cm9jZXNzZWRfY2xhaW1faWQYASABKAlIABIYCg5jbGFpbV9ncm91cF9pZBgC",
+            "IAEoCUgAEhwKFG1vbml0b3JpbmdfcmVwb3J0X2lkGAMgASgJEkQKEnZhcmlh",
+            "Ymxlc19hZGp1c3RlZBgEIAMoCzIoLnZlcnJhLmNjcy5leHRlbnNpb25TZXQu",
+            "VmFyaWFibGVBZGp1c3RlZBIPCgdjb21tZW50GAUgASgJQhEKD2lzc3VhbmNl",
+            "X3RhcmdldCKJAQoQVmFyaWFibGVBZGp1c3RlZBIeChZjaGVja3BvaW50X3Zh",
+            "cmlhYmxlX2lkGAEgASgJEhMKC3RlbXBsYXRlX2lkGAIgASgJEhgKEHRlbXBs",
+            "YXRlX3ZlcnNpb24YAyABKAkSFQoNdXBkYXRlZF92YWx1ZRgEIAEoCRIPCgdj",
+            "b21tZW50GAUgASgJIpQCCiNDYWxjdWxhdGlvblN1Y2NlZWRBZGp1c3RtZW50",
+            "UmVxdWVzdBIcChJwcm9jZXNzZWRfY2xhaW1faWQYASABKAlIABIYCg5jbGFp",
+            "bV9ncm91cF9pZBgCIAEoCUgAEhwKFG1vbml0b3JpbmdfcmVwb3J0X2lkGAMg",
+            "ASgJEiQKHHN1cHBsaWVyX2NhbGN1bGF0ZWRfcXVhbnRpdHkYBCABKAESJAoc",
+            "cmVnaXN0cnlfY2FsY3VsYXRlZF9xdWFudGl0eRgFIAEoARInCh9wZXJjZW50",
+            "X21hcmdpbl9vZl9lcnJvcl9zZXR0aW5nGAYgASgFEg8KB2NvbW1lbnQYByAB",
+            "KAlCEQoPaXNzdWFuY2VfdGFyZ2V0IuYBCiRDYWxjdWxhdGlvblN1Y2NlZWRB",
+            "ZGp1c3RtZW50UmVzcG9uc2USHAoScHJvY2Vzc2VkX2NsYWltX2lkGAEgASgJ",
+            "SAASGAoOY2xhaW1fZ3JvdXBfaWQYAiABKAlIABIcChRtb25pdG9yaW5nX3Jl",
+            "cG9ydF9pZBgDIAEoCRJEChJ2YXJpYWJsZXNfYWRqdXN0ZWQYBCADKAsyKC52",
+            "ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LlZhcmlhYmxlQWRqdXN0ZWQSDwoHY29t",
+            "bWVudBgFIAEoCUIRCg9pc3N1YW5jZV90YXJnZXQioAEKJFZlcmlmaWNhdGlv",
+            "blJlcG9ydEluaXRpYWxpemVkUmVxdWVzdBIcChJwcm9jZXNzZWRfY2xhaW1f",
+            "aWQYASABKAlIABIYCg5jbGFpbV9ncm91cF9pZBgCIAEoCUgAEhwKFG1vbml0",
+            "b3JpbmdfUmVwb3J0X2lkGAMgASgJEg8KB2NvbW1lbnQYBCABKAlCEQoPaXNz",
+            "dWFuY2VfdGFyZ2V0IqEBCiVWZXJpZmljYXRpb25SZXBvcnRJbml0aWFsaXpl",
+            "ZFJlc3BvbnNlEhwKEnByb2Nlc3NlZF9jbGFpbV9pZBgBIAEoCUgAEhgKDmNs",
+            "YWltX2dyb3VwX2lkGAIgASgJSAASHAoUbW9uaXRvcmluZ19SZXBvcnRfaWQY",
+            "AyABKAkSDwoHY29tbWVudBgEIAEoCUIRCg9pc3N1YW5jZV90YXJnZXQigwEK",
+            "DVZNMDA0OU9wdGlvbnMSTAoWY28yX21lYXN1cmVtZW50X29wdGlvbhgBIAEo",
+            "DjIsLnZlcnJhLmNjcy5leHRlbnNpb25TZXQuQ08yTWVhc3VyZW1lbnRPcHRp",
+            "b24SJAocSXNNYXNzRnJhY3Rpb25PZkNvMkF2YWlsYWJsZRgCIAEoCCIrCg5W",
+            "TUQwMDU2T3B0aW9ucxIZChF1c2VzX2Zvc3NpbF9mdWVscxgBIAEoCCJGCg5W",
+            "TUQwMDU3T3B0aW9ucxIZChF1c2VzX2Zvc3NpbF9mdWVscxgBIAEoCBIZChFk",
+            "aXJlY3RfbW9uaXRvcmluZxgCIAEoCCLZAwoOVk1EMDA1OE9wdGlvbnMScwoq",
+            "aW50ZW50aW9uYWxfZGlzY2hhcmdlX21lYXN1cmVtZW50X2FwcHJvYWNoGAEg",
+            "ASgOMj8udmVycmEuY2NzLmV4dGVuc2lvblNldC5JbnRlbnRpb25hbERpc2No",
+            "YXJnZU1lYXN1cmVtZW50QXBwcm9hY2gSZgowaW50ZW50aW9uYWxfc3VyZmFj",
+            "ZV9kaXNjaGFyZ2VfbWVhc3VyZW1lbnRfb3B0aW9uGAIgASgOMiwudmVycmEu",
+            "Y2NzLmV4dGVuc2lvblNldC5DTzJNZWFzdXJlbWVudE9wdGlvbhJpCjNpbnRl",
+            "bnRpb25hbF9zdWJzdXJmYWNlX2Rpc2NoYXJnZV9tZWFzdXJlbWVudF9vcHRp",
+            "b24YAyABKA4yLC52ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LkNPMk1lYXN1cmVt",
+            "ZW50T3B0aW9uEn8KL3VuaW50ZW50aW9uYWxfc3VyZmFjZV9kaXNjaGFyZ2Vf",
+            "ZW1pc3Npb25fc291cmNlGAQgASgOMkYudmVycmEuY2NzLmV4dGVuc2lvblNl",
+            "dC5FbWlzc2lvblNvdXJjZUZvclVuaW50ZW50aW9uYWxTdXJmYWNlRGlzY2hh",
+            "cmdlIpgBCg5WTUQwMDU5T3B0aW9ucxKFAQo0Y2FsY3VsYXRpbmdfbGVha2Fn",
+            "ZV9mcm9tX2Jpb21hc3NfY3VsdGl2YXRpb25fb3B0aW9ucxgBIAEoDjJHLnZl",
+            "cnJhLmNjcy5leHRlbnNpb25TZXQuQ2FsY3VsYXRpbmdMZWFrYWdlRnJvbUJp",
+            "b21hc3NDdWx0aXZhdGlvbk9wdGlvbnMiiAEKDVZUMDAxM09wdGlvbnMSdwot",
+            "YWxsb2NhdGVfcHJvamVjdF9hbmRfbGVha2FnZV9lbWlzc2lvbl9vcHRpb25z",
+            "GAEgASgOMkAudmVycmEuY2NzLmV4dGVuc2lvblNldC5BbGxvY2F0ZVByb2pl",
+            "Y3RBbmRMZWFrYWdlRW1pc3Npb25PcHRpb25zIpAHChdWYXJpYWJsZVRlbXBs",
+            "YXRlT3B0aW9ucxJWCiBhcHBsaWVzX2Zvcl9jbzJfbWVhc3VyZW1lbnRfdHlw",
+            "ZRgBIAEoDjIsLnZlcnJhLmNjcy5leHRlbnNpb25TZXQuQ08yTWVhc3VyZW1l",
+            "bnRPcHRpb24SIwobYXBwbGllc19mb3JfZm9zc2lsX2Z1ZWxfdXNlGAIgASgI",
+            "EiMKG3RyYW5zcG9ydF9kaXJlY3RfbW9uaXRvcmluZxgDIAEoCBJ7CjJzdG9y",
+            "YWdlX2ludGVudGlvbmFsX2Rpc2NoYXJnZV9tZWFzdXJlbWVudF9hcHByb2Fj",
+            "aBgEIAEoDjI/LnZlcnJhLmNjcy5leHRlbnNpb25TZXQuSW50ZW50aW9uYWxE",
+            "aXNjaGFyZ2VNZWFzdXJlbWVudEFwcHJvYWNoEmcKMXN0b3JhZ2Vfc3VyZmFj",
+            "ZV9pbnRlbnRpb25hbF9kaXNjaGFyZ2VfbWVhc3VyZW1lbnQYBSABKA4yLC52",
+            "ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LkNPMk1lYXN1cmVtZW50T3B0aW9uEmoK",
+            "NHN0b3JhZ2Vfc3Vic3VyZmFjZV9pbnRlbnRpb25hbF9kaXNjaGFyZ2VfbWVh",
+            "c3VyZW1lbnQYBiABKA4yLC52ZXJyYS5jY3MuZXh0ZW5zaW9uU2V0LkNPMk1l",
+            "YXN1cmVtZW50T3B0aW9uEocBCjdzdG9yYWdlX3VuaW50ZW50aW9uYWxfc3Vy",
+            "ZmFjZV9kaXNjaGFyZ2VfZW1pc3Npb25fc291cmNlGAcgASgOMkYudmVycmEu",
+            "Y2NzLmV4dGVuc2lvblNldC5FbWlzc2lvblNvdXJjZUZvclVuaW50ZW50aW9u",
+            "YWxTdXJmYWNlRGlzY2hhcmdlEn4KLWJlY2NzX2Jpb21hc3NfY3VsdGl2YXRp",
+            "b25fbGVha2FnZV9jYWxjdWxhdGlvbhgIIAEoDjJHLnZlcnJhLmNjcy5leHRl",
+            "bnNpb25TZXQuQ2FsY3VsYXRpbmdMZWFrYWdlRnJvbUJpb21hc3NDdWx0aXZh",
+            "dGlvbk9wdGlvbnMSdwotdnQwMDEzX2FsbG9jYXRlX3Byb2plY3RfYW5kX2xl",
+            "YWthZ2VfZW1pc3Npb25zGAkgASgOMkAudmVycmEuY2NzLmV4dGVuc2lvblNl",
+            "dC5BbGxvY2F0ZVByb2plY3RBbmRMZWFrYWdlRW1pc3Npb25PcHRpb25zIt0D",
+            "CgxWZXJyYVByb2plY3QSCgoCaWQYASABKAkSFgoOcHJvamVjdF9udW1iZXIY",
+            "AiABKAkSEgoKcHJvamVjdF9pZBgDIAEoCRISCgphY2NvdW50X2lkGAQgASgJ",
+            "EhoKEnByb2plY3RfcHJvcG9uZW50cxgFIAMoCRIZChFzdGFuZGFyZF90ZW1w",
+            "bGF0ZRgGIAEoCRIeChZzdGFuZGFyZF90ZW1wbGF0ZV9uYW1lGAcgASgJEiIK",
+            "Gm1ldGhvZG9sb2d5X3RlbXBsYXRlX3RpdGxlGAggASgJEhwKFG1ldGhvZG9s",
+            "b2d5X3RlbXBsYXRlGAkgASgJEh4KFm1vbml0b3JpbmdfcmVwb3J0X25hbWUY",
+            "CiABKAkSGQoRc3VibWlzc2lvbl9zdGF0dXMYCyABKAkSFAoMcHJvamVjdF9u",
+            "YW1lGAwgASgJEjUKLWZldGNoX3Byb2plY3RfYm91bmRhcnlfZnJvbV9jYWxj",
+            "dWxhdGlvbl9pbnB1dBgNIAEoCBIkChxlc3RpbWF0ZWRfcHJvamVjdF9zdGFy",
+            "dF9kYXRlGA4gASgJEjoKCWxvY2F0aW9ucxgPIAMoCzInLnZlcnJhLmNjcy5l",
+            "eHRlbnNpb25TZXQuUHJvamVjdExvY2F0aW9uIusBCg9Qcm9qZWN0TG9jYXRp",
+            "b24SGAoQcHJvamVjdF9pbnN0YW5jZRgBIAEoCRIPCgdjb3VudHJ5GAIgASgJ",
+            "EgwKBGNpdHkYAyABKAkSFgoOc3RhdGVfcHJvdmluY2UYBCABKAkSFAoMbGF0",
+            "aXR1ZGVfZF9kGAUgASgJEhUKDWxvbmdpdHVkZV9kX2QYBiABKAkSFgoObGF0",
+            "aXR1ZGVfZF9tX3MYByABKAkSFwoPbG9uZ2l0dWRlX2RfbV9zGAggASgJEhYK",
+            "DmFjcmVzX2hlY3RhcmVzGAkgASgJEhEKCWFyZWFfdW5pdBgKIAEoCSKGAQof",
+            "VmVycmFSZWdpc3RyeUFnZW50Q29uZmlndXJhdGlvbhIqCiJ0aHJlc2hvbGRf",
+            "Zm9yX21hcmdpbl9vZl9kaWZmZXJlbmNlGAEgASgFEhEKCWNsaWVudF9pZBgC",
+            "IAEoCRINCgVzY29wZRgDIAEoCRIVCg1jYWxsX2JhY2tfdXJsGAQgASgJKqEB",
+            "CghGdWVsVHlwZRILCgdVTktOT1dOEAASDwoLTkFUVVJBTF9HQVMQARIKCgZE",
+            "SUVTRUwQAhIMCghHQVNPTElORRADEggKBENPQUwQBBILCgdCSU9NQVNTEAUS",
+            "DQoJQlJJTkVfR0FTEAYSDwoLRUxFQ1RSSUNJVFkQBxIHCgNLT0gQCBIJCgVD",
+            "YUNPMxAJEgcKA0NhTxAKEgkKBU9USEVSEDIqRAoMRW1pc3Npb25UeXBlEhkK",
+            "FUVNSVNTSU9OX1RZUEVfVU5LTk9XThAAEgcKA0NPMhABEgcKA0NINBACEgcK",
+            "A04yTxADKksKGVZlcmlmaWNhdGlvbkV4Y2VwdGlvblR5cGUSEwoPTEVER0VS",
+            "X1ZBUklBQkxFEAASGQoVREFUQV9QQUNLQUdFX1ZBUklBQkxFEAEqcQoUQ08y",
+            "TWVhc3VyZW1lbnRPcHRpb24SEgoOTk9UX0FQUExJQ0FCTEUQABINCglNQVNT",
+            "X0ZMT1cQARITCg9WT0xVTUVUUklDX0ZMT1cQAhIhCh1CT1RIX01BU1NfQU5E",
+            "X1ZPTFVNRVRSSUNfRkxPVxADKtABCidJbnRlbnRpb25hbERpc2NoYXJnZU1l",
+            "YXN1cmVtZW50QXBwcm9hY2gSFQoRSVNfTk9UX0FQUExJQ0FCTEUQABIaChZN",
+            "RUFTVVJFTUVOVF9PRl9WRU5USU5HEAESNgoyRVNUSU1BVElPTl9PRl9TVVJG",
+            "QUNFX1ZFTlRJTkdfRk9SX0lTT0xBVEVEX1ZPTFVNRVMQAhI6CjZFU1RJTUFU",
+            "SU9OX09GX1NVUkZBQ0VfVkVOVElOR19GT1JfTk9OX0lTT0xBVEVEX1ZPTFVN",
+            "RVMQAyp/Ci5FbWlzc2lvblNvdXJjZUZvclVuaW50ZW50aW9uYWxTdXJmYWNl",
+            "RGlzY2hhcmdlEhAKDERPRVNOVF9BUFBMWRAAEhYKEkZVR0lUSVZFX0VNSVNT",
+            "SU9OUxABEhkKFVJVUFRVUkVfT1JfTElORV9CUkVBSxACEggKBEJPVEgQAyqS",
+            "AQovQ2FsY3VsYXRpbmdMZWFrYWdlRnJvbUJpb21hc3NDdWx0aXZhdGlvbk9w",
+            "dGlvbnMSDAoITk9UX1VTRUQQABIRCg1ERUZBVUxUX1ZBTFVFEAESHQoZRU1C",
+            "T0RJRURfRU1JU1NJT05TX0ZBQ1RPUhACEh8KG0NBTENVTEFURV9MRUFLQUdF",
+            "X0VNSVNTSU9OUxADKnMKKEFsbG9jYXRlUHJvamVjdEFuZExlYWthZ2VFbWlz",
+            "c2lvbk9wdGlvbnMSEgoORE9FU19OT1RfQVBQTFkQABIaChZESUZGRVJFTlRJ",
+            "QVRJT05fTUVUSE9EEAESFwoTTUFTU19CQUxBTkNFX01FVEhPRBACQjMKFnZl",
+            "cnJhLmNjcy5leHRlbnNpb25TZXRQAaoCFlZlcnJhLkNjcy5FeHRlbnNpb25T",
+            "ZXRiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.AnyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Verra.Ccs.ExtensionSet.FuelType), typeof(global::Verra.Ccs.ExtensionSet.EmissionType), typeof(global::Verra.Ccs.ExtensionSet.VerificationExceptionType), typeof(global::Verra.Ccs.ExtensionSet.CO2MeasurementOption), typeof(global::Verra.Ccs.ExtensionSet.IntentionalDischargeMeasurementApproach), typeof(global::Verra.Ccs.ExtensionSet.EmissionSourceForUnintentionalSurfaceDischarge), typeof(global::Verra.Ccs.ExtensionSet.CalculatingLeakageFromBiomassCultivationOptions), typeof(global::Verra.Ccs.ExtensionSet.AllocateProjectAndLeakageEmissionOptions), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -285,13 +292,13 @@ namespace Verra.Ccs.ExtensionSet {
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceExceptionMitigation), global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceExceptionMitigation.Parser, new[]{ "VariableId", "ClaimSourceId", "AdjustedValue", "Description" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceRequest), global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceRequest.Parser, new[]{ "ImpactClaimId", "CheckpointId", "Exceptions" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceMitigationResponse), global::Verra.Ccs.ExtensionSet.CheckpointNonConformanceMitigationResponse.Parser, new[]{ "ImpactClaimId", "CheckpointId", "CheckpointDeferred", "Mitigations" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculateFailErrorsRequest), global::Verra.Ccs.ExtensionSet.CalculateFailErrorsRequest.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "DataType", "JsonData", "Comment" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculateFailErrorsResponse), global::Verra.Ccs.ExtensionSet.CalculateFailErrorsResponse.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "VariablesAdjusted", "Comment" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculateFailErrorsRequest), global::Verra.Ccs.ExtensionSet.CalculateFailErrorsRequest.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "DataType", "JsonData", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculateFailErrorsResponse), global::Verra.Ccs.ExtensionSet.CalculateFailErrorsResponse.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "VariablesAdjusted", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VariableAdjusted), global::Verra.Ccs.ExtensionSet.VariableAdjusted.Parser, new[]{ "CheckpointVariableId", "TemplateId", "TemplateVersion", "UpdatedValue", "Comment" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentRequest), global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentRequest.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "SupplierCalculatedQuantity", "RegistryCalculatedQuantity", "PercentMarginOfErrorSetting", "Comment" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentResponse), global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentResponse.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "VariablesAdjusted", "Comment" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VerificationReportInitializedRequest), global::Verra.Ccs.ExtensionSet.VerificationReportInitializedRequest.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "Comment" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VerificationReportInitializedResponse), global::Verra.Ccs.ExtensionSet.VerificationReportInitializedResponse.Parser, new[]{ "ProcessedClaimId", "MonitoringReportId", "Comment" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentRequest), global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentRequest.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "SupplierCalculatedQuantity", "RegistryCalculatedQuantity", "PercentMarginOfErrorSetting", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentResponse), global::Verra.Ccs.ExtensionSet.CalculationSucceedAdjustmentResponse.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "VariablesAdjusted", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VerificationReportInitializedRequest), global::Verra.Ccs.ExtensionSet.VerificationReportInitializedRequest.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VerificationReportInitializedResponse), global::Verra.Ccs.ExtensionSet.VerificationReportInitializedResponse.Parser, new[]{ "ProcessedClaimId", "ClaimGroupId", "MonitoringReportId", "Comment" }, new[]{ "IssuanceTarget" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VM0049Options), global::Verra.Ccs.ExtensionSet.VM0049Options.Parser, new[]{ "Co2MeasurementOption", "IsMassFractionOfCo2Available" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VMD0056Options), global::Verra.Ccs.ExtensionSet.VMD0056Options.Parser, new[]{ "UsesFossilFuels" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Verra.Ccs.ExtensionSet.VMD0057Options), global::Verra.Ccs.ExtensionSet.VMD0057Options.Parser, new[]{ "UsesFossilFuels", "DirectMonitoring" }, null, null, null, null),
@@ -12511,11 +12518,19 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CalculateFailErrorsRequest(CalculateFailErrorsRequest other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       dataType_ = other.dataType_;
       jsonData_ = other.jsonData_;
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -12527,18 +12542,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12550,7 +12611,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "data_type" field.</summary>
-    public const int DataTypeFieldNumber = 3;
+    public const int DataTypeFieldNumber = 4;
     private string dataType_ = "";
     /// <summary>
     ///the object type if you want to deserialize the json Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
@@ -12565,7 +12626,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "json_data" field.</summary>
-    public const int JsonDataFieldNumber = 4;
+    public const int JsonDataFieldNumber = 5;
     private string jsonData_ = "";
     /// <summary>
     ///the contents of the json data for the error response, e.g., Verra.Ccs.Reporting.Model.Api.Responses.CalculateErrResponse
@@ -12580,7 +12641,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 5;
+    public const int CommentFieldNumber = 6;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12589,6 +12650,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12607,10 +12689,12 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if (DataType != other.DataType) return false;
       if (JsonData != other.JsonData) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -12618,11 +12702,13 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       if (DataType.Length != 0) hash ^= DataType.GetHashCode();
       if (JsonData.Length != 0) hash ^= JsonData.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -12641,24 +12727,28 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (DataType.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(DataType);
       }
       if (JsonData.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(JsonData);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(42);
+        output.WriteRawTag(50);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -12671,24 +12761,28 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (DataType.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(DataType);
       }
       if (JsonData.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(JsonData);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(42);
+        output.WriteRawTag(50);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -12701,8 +12795,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -12728,9 +12825,6 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
@@ -12743,6 +12837,15 @@ namespace Verra.Ccs.ExtensionSet {
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -12767,18 +12870,22 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            DataType = input.ReadString();
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
-            JsonData = input.ReadString();
+            DataType = input.ReadString();
             break;
           }
           case 42: {
+            JsonData = input.ReadString();
+            break;
+          }
+          case 50: {
             Comment = input.ReadString();
             break;
           }
@@ -12806,18 +12913,22 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            DataType = input.ReadString();
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
-            JsonData = input.ReadString();
+            DataType = input.ReadString();
             break;
           }
           case 42: {
+            JsonData = input.ReadString();
+            break;
+          }
+          case 50: {
             Comment = input.ReadString();
             break;
           }
@@ -12863,10 +12974,18 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CalculateFailErrorsResponse(CalculateFailErrorsResponse other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       variablesAdjusted_ = other.variablesAdjusted_.Clone();
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -12878,18 +12997,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12901,9 +13066,9 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "variables_adjusted" field.</summary>
-    public const int VariablesAdjustedFieldNumber = 3;
+    public const int VariablesAdjustedFieldNumber = 4;
     private static readonly pb::FieldCodec<global::Verra.Ccs.ExtensionSet.VariableAdjusted> _repeated_variablesAdjusted_codec
-        = pb::FieldCodec.ForMessage(26, global::Verra.Ccs.ExtensionSet.VariableAdjusted.Parser);
+        = pb::FieldCodec.ForMessage(34, global::Verra.Ccs.ExtensionSet.VariableAdjusted.Parser);
     private readonly pbc::RepeatedField<global::Verra.Ccs.ExtensionSet.VariableAdjusted> variablesAdjusted_ = new pbc::RepeatedField<global::Verra.Ccs.ExtensionSet.VariableAdjusted>();
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12912,7 +13077,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 4;
+    public const int CommentFieldNumber = 5;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -12921,6 +13086,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12939,9 +13125,11 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if(!variablesAdjusted_.Equals(other.variablesAdjusted_)) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -12949,10 +13137,12 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       hash ^= variablesAdjusted_.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -12971,17 +13161,21 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       variablesAdjusted_.WriteTo(output, _repeated_variablesAdjusted_codec);
       if (Comment.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -12994,17 +13188,21 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       variablesAdjusted_.WriteTo(ref output, _repeated_variablesAdjusted_codec);
       if (Comment.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -13017,8 +13215,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -13039,9 +13240,6 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
@@ -13049,6 +13247,15 @@ namespace Verra.Ccs.ExtensionSet {
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -13073,14 +13280,18 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            variablesAdjusted_.AddEntriesFrom(input, _repeated_variablesAdjusted_codec);
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
+            variablesAdjusted_.AddEntriesFrom(input, _repeated_variablesAdjusted_codec);
+            break;
+          }
+          case 42: {
             Comment = input.ReadString();
             break;
           }
@@ -13108,14 +13319,18 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            variablesAdjusted_.AddEntriesFrom(ref input, _repeated_variablesAdjusted_codec);
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
+            variablesAdjusted_.AddEntriesFrom(ref input, _repeated_variablesAdjusted_codec);
+            break;
+          }
+          case 42: {
             Comment = input.ReadString();
             break;
           }
@@ -13510,12 +13725,20 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CalculationSucceedAdjustmentRequest(CalculationSucceedAdjustmentRequest other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       supplierCalculatedQuantity_ = other.supplierCalculatedQuantity_;
       registryCalculatedQuantity_ = other.registryCalculatedQuantity_;
       percentMarginOfErrorSetting_ = other.percentMarginOfErrorSetting_;
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -13527,18 +13750,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13550,7 +13819,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "supplier_calculated_quantity" field.</summary>
-    public const int SupplierCalculatedQuantityFieldNumber = 3;
+    public const int SupplierCalculatedQuantityFieldNumber = 4;
     private double supplierCalculatedQuantity_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13562,7 +13831,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "registry_calculated_quantity" field.</summary>
-    public const int RegistryCalculatedQuantityFieldNumber = 4;
+    public const int RegistryCalculatedQuantityFieldNumber = 5;
     private double registryCalculatedQuantity_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13574,7 +13843,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "percent_margin_of_error_setting" field.</summary>
-    public const int PercentMarginOfErrorSettingFieldNumber = 5;
+    public const int PercentMarginOfErrorSettingFieldNumber = 6;
     private int percentMarginOfErrorSetting_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13586,7 +13855,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 6;
+    public const int CommentFieldNumber = 7;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13595,6 +13864,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13613,11 +13903,13 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if (!pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(SupplierCalculatedQuantity, other.SupplierCalculatedQuantity)) return false;
       if (!pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(RegistryCalculatedQuantity, other.RegistryCalculatedQuantity)) return false;
       if (PercentMarginOfErrorSetting != other.PercentMarginOfErrorSetting) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -13625,12 +13917,14 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       if (SupplierCalculatedQuantity != 0D) hash ^= pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.GetHashCode(SupplierCalculatedQuantity);
       if (RegistryCalculatedQuantity != 0D) hash ^= pbc::ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.GetHashCode(RegistryCalculatedQuantity);
       if (PercentMarginOfErrorSetting != 0) hash ^= PercentMarginOfErrorSetting.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -13649,28 +13943,32 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (SupplierCalculatedQuantity != 0D) {
-        output.WriteRawTag(25);
+        output.WriteRawTag(33);
         output.WriteDouble(SupplierCalculatedQuantity);
       }
       if (RegistryCalculatedQuantity != 0D) {
-        output.WriteRawTag(33);
+        output.WriteRawTag(41);
         output.WriteDouble(RegistryCalculatedQuantity);
       }
       if (PercentMarginOfErrorSetting != 0) {
-        output.WriteRawTag(40);
+        output.WriteRawTag(48);
         output.WriteInt32(PercentMarginOfErrorSetting);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(50);
+        output.WriteRawTag(58);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -13683,28 +13981,32 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (SupplierCalculatedQuantity != 0D) {
-        output.WriteRawTag(25);
+        output.WriteRawTag(33);
         output.WriteDouble(SupplierCalculatedQuantity);
       }
       if (RegistryCalculatedQuantity != 0D) {
-        output.WriteRawTag(33);
+        output.WriteRawTag(41);
         output.WriteDouble(RegistryCalculatedQuantity);
       }
       if (PercentMarginOfErrorSetting != 0) {
-        output.WriteRawTag(40);
+        output.WriteRawTag(48);
         output.WriteInt32(PercentMarginOfErrorSetting);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(50);
+        output.WriteRawTag(58);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -13717,8 +14019,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -13747,9 +14052,6 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
@@ -13765,6 +14067,15 @@ namespace Verra.Ccs.ExtensionSet {
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -13789,22 +14100,26 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
+            ClaimGroupId = input.ReadString();
+            break;
+          }
+          case 26: {
             MonitoringReportId = input.ReadString();
             break;
           }
-          case 25: {
+          case 33: {
             SupplierCalculatedQuantity = input.ReadDouble();
             break;
           }
-          case 33: {
+          case 41: {
             RegistryCalculatedQuantity = input.ReadDouble();
             break;
           }
-          case 40: {
+          case 48: {
             PercentMarginOfErrorSetting = input.ReadInt32();
             break;
           }
-          case 50: {
+          case 58: {
             Comment = input.ReadString();
             break;
           }
@@ -13832,22 +14147,26 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
+            ClaimGroupId = input.ReadString();
+            break;
+          }
+          case 26: {
             MonitoringReportId = input.ReadString();
             break;
           }
-          case 25: {
+          case 33: {
             SupplierCalculatedQuantity = input.ReadDouble();
             break;
           }
-          case 33: {
+          case 41: {
             RegistryCalculatedQuantity = input.ReadDouble();
             break;
           }
-          case 40: {
+          case 48: {
             PercentMarginOfErrorSetting = input.ReadInt32();
             break;
           }
-          case 50: {
+          case 58: {
             Comment = input.ReadString();
             break;
           }
@@ -13893,10 +14212,18 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CalculationSucceedAdjustmentResponse(CalculationSucceedAdjustmentResponse other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       variablesAdjusted_ = other.variablesAdjusted_.Clone();
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -13908,18 +14235,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13931,9 +14304,9 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "variables_adjusted" field.</summary>
-    public const int VariablesAdjustedFieldNumber = 3;
+    public const int VariablesAdjustedFieldNumber = 4;
     private static readonly pb::FieldCodec<global::Verra.Ccs.ExtensionSet.VariableAdjusted> _repeated_variablesAdjusted_codec
-        = pb::FieldCodec.ForMessage(26, global::Verra.Ccs.ExtensionSet.VariableAdjusted.Parser);
+        = pb::FieldCodec.ForMessage(34, global::Verra.Ccs.ExtensionSet.VariableAdjusted.Parser);
     private readonly pbc::RepeatedField<global::Verra.Ccs.ExtensionSet.VariableAdjusted> variablesAdjusted_ = new pbc::RepeatedField<global::Verra.Ccs.ExtensionSet.VariableAdjusted>();
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13942,7 +14315,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 4;
+    public const int CommentFieldNumber = 5;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -13951,6 +14324,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13969,9 +14363,11 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if(!variablesAdjusted_.Equals(other.variablesAdjusted_)) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -13979,10 +14375,12 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       hash ^= variablesAdjusted_.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -14001,17 +14399,21 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       variablesAdjusted_.WriteTo(output, _repeated_variablesAdjusted_codec);
       if (Comment.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14024,17 +14426,21 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       variablesAdjusted_.WriteTo(ref output, _repeated_variablesAdjusted_codec);
       if (Comment.Length != 0) {
-        output.WriteRawTag(34);
+        output.WriteRawTag(42);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14047,8 +14453,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -14069,9 +14478,6 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
@@ -14079,6 +14485,15 @@ namespace Verra.Ccs.ExtensionSet {
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -14103,14 +14518,18 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            variablesAdjusted_.AddEntriesFrom(input, _repeated_variablesAdjusted_codec);
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
+            variablesAdjusted_.AddEntriesFrom(input, _repeated_variablesAdjusted_codec);
+            break;
+          }
+          case 42: {
             Comment = input.ReadString();
             break;
           }
@@ -14138,14 +14557,18 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
-            variablesAdjusted_.AddEntriesFrom(ref input, _repeated_variablesAdjusted_codec);
+            MonitoringReportId = input.ReadString();
             break;
           }
           case 34: {
+            variablesAdjusted_.AddEntriesFrom(ref input, _repeated_variablesAdjusted_codec);
+            break;
+          }
+          case 42: {
             Comment = input.ReadString();
             break;
           }
@@ -14194,9 +14617,17 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public VerificationReportInitializedRequest(VerificationReportInitializedRequest other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -14208,18 +14639,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_Report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -14231,7 +14708,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 3;
+    public const int CommentFieldNumber = 4;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -14240,6 +14717,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14258,8 +14756,10 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -14267,9 +14767,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -14288,16 +14790,20 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14310,16 +14816,20 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14332,8 +14842,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -14353,15 +14866,21 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -14386,10 +14905,14 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
+            MonitoringReportId = input.ReadString();
+            break;
+          }
+          case 34: {
             Comment = input.ReadString();
             break;
           }
@@ -14417,10 +14940,14 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
+            MonitoringReportId = input.ReadString();
+            break;
+          }
+          case 34: {
             Comment = input.ReadString();
             break;
           }
@@ -14466,9 +14993,17 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public VerificationReportInitializedResponse(VerificationReportInitializedResponse other) : this() {
-      processedClaimId_ = other.processedClaimId_;
       monitoringReportId_ = other.monitoringReportId_;
       comment_ = other.comment_;
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -14480,18 +15015,64 @@ namespace Verra.Ccs.ExtensionSet {
 
     /// <summary>Field number for the "processed_claim_id" field.</summary>
     public const int ProcessedClaimIdFieldNumber = 1;
-    private string processedClaimId_ = "";
+    /// <summary>
+    ///the claim id assigned to the impact claim
+    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ProcessedClaimId {
-      get { return processedClaimId_; }
+      get { return HasProcessedClaimId ? (string) issuanceTarget_ : ""; }
       set {
-        processedClaimId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ProcessedClaimId;
+      }
+    }
+    /// <summary>Gets whether the "processed_claim_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasProcessedClaimId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ProcessedClaimId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "processed_claim_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProcessedClaimId() {
+      if (HasProcessedClaimId) {
+        ClearIssuanceTarget();
+      }
+    }
+
+    /// <summary>Field number for the "claim_group_id" field.</summary>
+    public const int ClaimGroupIdFieldNumber = 2;
+    /// <summary>
+    ///the claim group id assigned to the impact claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClaimGroupId {
+      get { return HasClaimGroupId ? (string) issuanceTarget_ : ""; }
+      set {
+        issuanceTarget_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        issuanceTargetCase_ = IssuanceTargetOneofCase.ClaimGroupId;
+      }
+    }
+    /// <summary>Gets whether the "claim_group_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClaimGroupId {
+      get { return issuanceTargetCase_ == IssuanceTargetOneofCase.ClaimGroupId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "claim_group_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClaimGroupId() {
+      if (HasClaimGroupId) {
+        ClearIssuanceTarget();
       }
     }
 
     /// <summary>Field number for the "monitoring_Report_id" field.</summary>
-    public const int MonitoringReportIdFieldNumber = 2;
+    public const int MonitoringReportIdFieldNumber = 3;
     private string monitoringReportId_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -14503,7 +15084,7 @@ namespace Verra.Ccs.ExtensionSet {
     }
 
     /// <summary>Field number for the "comment" field.</summary>
-    public const int CommentFieldNumber = 3;
+    public const int CommentFieldNumber = 4;
     private string comment_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -14512,6 +15093,27 @@ namespace Verra.Ccs.ExtensionSet {
       set {
         comment_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    private object issuanceTarget_;
+    /// <summary>Enum of possible cases for the "issuance_target" oneof.</summary>
+    public enum IssuanceTargetOneofCase {
+      None = 0,
+      ProcessedClaimId = 1,
+      ClaimGroupId = 2,
+    }
+    private IssuanceTargetOneofCase issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public IssuanceTargetOneofCase IssuanceTargetCase {
+      get { return issuanceTargetCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIssuanceTarget() {
+      issuanceTargetCase_ = IssuanceTargetOneofCase.None;
+      issuanceTarget_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14530,8 +15132,10 @@ namespace Verra.Ccs.ExtensionSet {
         return true;
       }
       if (ProcessedClaimId != other.ProcessedClaimId) return false;
+      if (ClaimGroupId != other.ClaimGroupId) return false;
       if (MonitoringReportId != other.MonitoringReportId) return false;
       if (Comment != other.Comment) return false;
+      if (IssuanceTargetCase != other.IssuanceTargetCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -14539,9 +15143,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      if (ProcessedClaimId.Length != 0) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasProcessedClaimId) hash ^= ProcessedClaimId.GetHashCode();
+      if (HasClaimGroupId) hash ^= ClaimGroupId.GetHashCode();
       if (MonitoringReportId.Length != 0) hash ^= MonitoringReportId.GetHashCode();
       if (Comment.Length != 0) hash ^= Comment.GetHashCode();
+      hash ^= (int) issuanceTargetCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -14560,16 +15166,20 @@ namespace Verra.Ccs.ExtensionSet {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14582,16 +15192,20 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         output.WriteRawTag(10);
         output.WriteString(ProcessedClaimId);
       }
-      if (MonitoringReportId.Length != 0) {
+      if (HasClaimGroupId) {
         output.WriteRawTag(18);
+        output.WriteString(ClaimGroupId);
+      }
+      if (MonitoringReportId.Length != 0) {
+        output.WriteRawTag(26);
         output.WriteString(MonitoringReportId);
       }
       if (Comment.Length != 0) {
-        output.WriteRawTag(26);
+        output.WriteRawTag(34);
         output.WriteString(Comment);
       }
       if (_unknownFields != null) {
@@ -14604,8 +15218,11 @@ namespace Verra.Ccs.ExtensionSet {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      if (ProcessedClaimId.Length != 0) {
+      if (HasProcessedClaimId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ProcessedClaimId);
+      }
+      if (HasClaimGroupId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ClaimGroupId);
       }
       if (MonitoringReportId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(MonitoringReportId);
@@ -14625,15 +15242,21 @@ namespace Verra.Ccs.ExtensionSet {
       if (other == null) {
         return;
       }
-      if (other.ProcessedClaimId.Length != 0) {
-        ProcessedClaimId = other.ProcessedClaimId;
-      }
       if (other.MonitoringReportId.Length != 0) {
         MonitoringReportId = other.MonitoringReportId;
       }
       if (other.Comment.Length != 0) {
         Comment = other.Comment;
       }
+      switch (other.IssuanceTargetCase) {
+        case IssuanceTargetOneofCase.ProcessedClaimId:
+          ProcessedClaimId = other.ProcessedClaimId;
+          break;
+        case IssuanceTargetOneofCase.ClaimGroupId:
+          ClaimGroupId = other.ClaimGroupId;
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -14658,10 +15281,14 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
+            MonitoringReportId = input.ReadString();
+            break;
+          }
+          case 34: {
             Comment = input.ReadString();
             break;
           }
@@ -14689,10 +15316,14 @@ namespace Verra.Ccs.ExtensionSet {
             break;
           }
           case 18: {
-            MonitoringReportId = input.ReadString();
+            ClaimGroupId = input.ReadString();
             break;
           }
           case 26: {
+            MonitoringReportId = input.ReadString();
+            break;
+          }
+          case 34: {
             Comment = input.ReadString();
             break;
           }

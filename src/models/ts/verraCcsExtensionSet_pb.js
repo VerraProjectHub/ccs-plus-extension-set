@@ -28,10 +28,14 @@ goog.object.extend(proto, google_protobuf_timestamp_pb);
 goog.exportSymbol('proto.verra.ccs.extensionSet.AllocateProjectAndLeakageEmissionOptions', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CO2MeasurementOption', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalculateFailErrorsRequest', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalculateFailErrorsResponse', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalculatingLeakageFromBiomassCultivationOptions', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalibrateInstrumentRequest', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalibrateInstrumentResponse', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.CalibrationResult', null, global);
@@ -87,7 +91,9 @@ goog.exportSymbol('proto.verra.ccs.extensionSet.VariableTemplateOptions', null, 
 goog.exportSymbol('proto.verra.ccs.extensionSet.VentingEvent', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.VerificationExceptionType', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.VerificationReportInitializedRequest', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.VerificationReportInitializedResponse', null, global);
+goog.exportSymbol('proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.IssuanceTargetCase', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.VerraProject', null, global);
 goog.exportSymbol('proto.verra.ccs.extensionSet.VerraRegistryAgentConfiguration', null, global);
 /**
@@ -941,7 +947,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsRequest = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.CalculateFailErrorsRequest, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -962,7 +968,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.repeatedFields_, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.repeatedFields_, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.CalculateFailErrorsResponse, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -1004,7 +1010,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -1025,7 +1031,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.repeatedFields_, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.repeatedFields_, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -1046,7 +1052,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedRequest = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.VerificationReportInitializedRequest, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -1067,7 +1073,7 @@ if (goog.DEBUG && !COMPILED) {
  * @constructor
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedResponse = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, null);
+  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_);
 };
 goog.inherits(proto.verra.ccs.extensionSet.VerificationReportInitializedResponse, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -9881,6 +9887,32 @@ proto.verra.ccs.extensionSet.CheckpointNonConformanceMitigationResponse.prototyp
 
 
 
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_[0]));
+};
+
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
@@ -9912,11 +9944,12 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.toObject = fun
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
-dataType: jspb.Message.getFieldWithDefault(msg, 3, ""),
-jsonData: jspb.Message.getFieldWithDefault(msg, 4, ""),
-comment: jspb.Message.getFieldWithDefault(msg, 5, "")
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
+dataType: jspb.Message.getFieldWithDefault(msg, 4, ""),
+jsonData: jspb.Message.getFieldWithDefault(msg, 5, ""),
+comment: jspb.Message.getFieldWithDefault(msg, 6, "")
   };
 
   if (includeInstance) {
@@ -9959,17 +9992,21 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.deserializeBinaryFromRea
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
       var value = /** @type {string} */ (reader.readString());
-      msg.setDataType(value);
+      msg.setMonitoringReportId(value);
       break;
     case 4:
       var value = /** @type {string} */ (reader.readString());
-      msg.setJsonData(value);
+      msg.setDataType(value);
       break;
     case 5:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setJsonData(value);
+      break;
+    case 6:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -10002,38 +10039,45 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.serializeBinar
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getDataType();
   if (f.length > 0) {
     writer.writeString(
-      3,
+      4,
       f
     );
   }
   f = message.getJsonData();
   if (f.length > 0) {
     writer.writeString(
-      4,
+      5,
       f
     );
   }
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      5,
+      6,
       f
     );
   }
@@ -10054,15 +10098,33 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getProcessedCl
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -10071,16 +10133,34 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getMonitoringR
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string data_type = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_report_id = 3;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getDataType = function() {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getMonitoringReportId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
 
@@ -10089,16 +10169,16 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getDataType = 
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setDataType = function(value) {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setMonitoringReportId = function(value) {
   return jspb.Message.setProto3StringField(this, 3, value);
 };
 
 
 /**
- * optional string json_data = 4;
+ * optional string data_type = 4;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getJsonData = function() {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getDataType = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 4, ""));
 };
 
@@ -10107,16 +10187,16 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getJsonData = 
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setJsonData = function(value) {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setDataType = function(value) {
   return jspb.Message.setProto3StringField(this, 4, value);
 };
 
 
 /**
- * optional string comment = 5;
+ * optional string json_data = 5;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getComment = function() {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getJsonData = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 5, ""));
 };
 
@@ -10125,8 +10205,26 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getComment = f
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setComment = function(value) {
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setJsonData = function(value) {
   return jspb.Message.setProto3StringField(this, 5, value);
+};
+
+
+/**
+ * optional string comment = 6;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.getComment = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 6, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setComment = function(value) {
+  return jspb.Message.setProto3StringField(this, 6, value);
 };
 
 
@@ -10136,7 +10234,33 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsRequest.prototype.setComment = f
  * @private {!Array<number>}
  * @const
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.repeatedFields_ = [3];
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.repeatedFields_ = [4];
+
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_[0]));
+};
 
 
 
@@ -10169,11 +10293,12 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.toObject = fu
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
 variablesAdjustedList: jspb.Message.toObjectList(msg.getVariablesAdjustedList(),
     proto.verra.ccs.extensionSet.VariableAdjusted.toObject, includeInstance),
-comment: jspb.Message.getFieldWithDefault(msg, 4, "")
+comment: jspb.Message.getFieldWithDefault(msg, 5, "")
   };
 
   if (includeInstance) {
@@ -10216,14 +10341,18 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.deserializeBinaryFromRe
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setMonitoringReportId(value);
+      break;
+    case 4:
       var value = new proto.verra.ccs.extensionSet.VariableAdjusted;
       reader.readMessage(value,proto.verra.ccs.extensionSet.VariableAdjusted.deserializeBinaryFromReader);
       msg.addVariablesAdjusted(value);
       break;
-    case 4:
+    case 5:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -10256,24 +10385,31 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.serializeBina
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getVariablesAdjustedList();
   if (f.length > 0) {
     writer.writeRepeatedMessage(
-      3,
+      4,
       f,
       proto.verra.ccs.extensionSet.VariableAdjusted.serializeBinaryToWriter
     );
@@ -10281,7 +10417,7 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.serializeBinaryToWriter
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      4,
+      5,
       f
     );
   }
@@ -10302,15 +10438,33 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getProcessedC
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -10319,18 +10473,54 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getMonitoring
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
  */
-proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * repeated VariableAdjusted variables_adjusted = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_report_id = 3;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getMonitoringReportId = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setMonitoringReportId = function(value) {
+  return jspb.Message.setProto3StringField(this, 3, value);
+};
+
+
+/**
+ * repeated VariableAdjusted variables_adjusted = 4;
  * @return {!Array<!proto.verra.ccs.extensionSet.VariableAdjusted>}
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getVariablesAdjustedList = function() {
   return /** @type{!Array<!proto.verra.ccs.extensionSet.VariableAdjusted>} */ (
-    jspb.Message.getRepeatedWrapperField(this, proto.verra.ccs.extensionSet.VariableAdjusted, 3));
+    jspb.Message.getRepeatedWrapperField(this, proto.verra.ccs.extensionSet.VariableAdjusted, 4));
 };
 
 
@@ -10339,7 +10529,7 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getVariablesA
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
 */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setVariablesAdjustedList = function(value) {
-  return jspb.Message.setRepeatedWrapperField(this, 3, value);
+  return jspb.Message.setRepeatedWrapperField(this, 4, value);
 };
 
 
@@ -10349,7 +10539,7 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setVariablesA
  * @return {!proto.verra.ccs.extensionSet.VariableAdjusted}
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.addVariablesAdjusted = function(opt_value, opt_index) {
-  return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.verra.ccs.extensionSet.VariableAdjusted, opt_index);
+  return jspb.Message.addToRepeatedWrapperField(this, 4, opt_value, proto.verra.ccs.extensionSet.VariableAdjusted, opt_index);
 };
 
 
@@ -10363,11 +10553,11 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.clearVariable
 
 
 /**
- * optional string comment = 4;
+ * optional string comment = 5;
  * @return {string}
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getComment = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 4, ""));
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 5, ""));
 };
 
 
@@ -10376,7 +10566,7 @@ proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.getComment = 
  * @return {!proto.verra.ccs.extensionSet.CalculateFailErrorsResponse} returns this
  */
 proto.verra.ccs.extensionSet.CalculateFailErrorsResponse.prototype.setComment = function(value) {
-  return jspb.Message.setProto3StringField(this, 4, value);
+  return jspb.Message.setProto3StringField(this, 5, value);
 };
 
 
@@ -10631,6 +10821,32 @@ proto.verra.ccs.extensionSet.VariableAdjusted.prototype.setComment = function(va
 
 
 
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_[0]));
+};
+
 
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
@@ -10662,12 +10878,13 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.toObj
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
-supplierCalculatedQuantity: jspb.Message.getFloatingPointFieldWithDefault(msg, 3, 0.0),
-registryCalculatedQuantity: jspb.Message.getFloatingPointFieldWithDefault(msg, 4, 0.0),
-percentMarginOfErrorSetting: jspb.Message.getFieldWithDefault(msg, 5, 0),
-comment: jspb.Message.getFieldWithDefault(msg, 6, "")
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
+supplierCalculatedQuantity: jspb.Message.getFloatingPointFieldWithDefault(msg, 4, 0.0),
+registryCalculatedQuantity: jspb.Message.getFloatingPointFieldWithDefault(msg, 5, 0.0),
+percentMarginOfErrorSetting: jspb.Message.getFieldWithDefault(msg, 6, 0),
+comment: jspb.Message.getFieldWithDefault(msg, 7, "")
   };
 
   if (includeInstance) {
@@ -10710,21 +10927,25 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.deserializeBina
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
-      var value = /** @type {number} */ (reader.readDouble());
-      msg.setSupplierCalculatedQuantity(value);
+      var value = /** @type {string} */ (reader.readString());
+      msg.setMonitoringReportId(value);
       break;
     case 4:
       var value = /** @type {number} */ (reader.readDouble());
-      msg.setRegistryCalculatedQuantity(value);
+      msg.setSupplierCalculatedQuantity(value);
       break;
     case 5:
+      var value = /** @type {number} */ (reader.readDouble());
+      msg.setRegistryCalculatedQuantity(value);
+      break;
+    case 6:
       var value = /** @type {number} */ (reader.readInt32());
       msg.setPercentMarginOfErrorSetting(value);
       break;
-    case 6:
+    case 7:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -10757,45 +10978,52 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.seria
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getSupplierCalculatedQuantity();
   if (f !== 0.0) {
     writer.writeDouble(
-      3,
+      4,
       f
     );
   }
   f = message.getRegistryCalculatedQuantity();
   if (f !== 0.0) {
     writer.writeDouble(
-      4,
+      5,
       f
     );
   }
   f = message.getPercentMarginOfErrorSetting();
   if (f !== 0) {
     writer.writeInt32(
-      5,
+      6,
       f
     );
   }
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      6,
+      7,
       f
     );
   }
@@ -10816,15 +11044,33 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getPr
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -10833,34 +11079,52 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getMo
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional double supplier_calculated_quantity = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_report_id = 3;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getMonitoringReportId = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setMonitoringReportId = function(value) {
+  return jspb.Message.setProto3StringField(this, 3, value);
+};
+
+
+/**
+ * optional double supplier_calculated_quantity = 4;
  * @return {number}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getSupplierCalculatedQuantity = function() {
-  return /** @type {number} */ (jspb.Message.getFloatingPointFieldWithDefault(this, 3, 0.0));
-};
-
-
-/**
- * @param {number} value
- * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
- */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setSupplierCalculatedQuantity = function(value) {
-  return jspb.Message.setProto3FloatField(this, 3, value);
-};
-
-
-/**
- * optional double registry_calculated_quantity = 4;
- * @return {number}
- */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getRegistryCalculatedQuantity = function() {
   return /** @type {number} */ (jspb.Message.getFloatingPointFieldWithDefault(this, 4, 0.0));
 };
 
@@ -10869,17 +11133,35 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getRe
  * @param {number} value
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setRegistryCalculatedQuantity = function(value) {
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setSupplierCalculatedQuantity = function(value) {
   return jspb.Message.setProto3FloatField(this, 4, value);
 };
 
 
 /**
- * optional int32 percent_margin_of_error_setting = 5;
+ * optional double registry_calculated_quantity = 5;
+ * @return {number}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getRegistryCalculatedQuantity = function() {
+  return /** @type {number} */ (jspb.Message.getFloatingPointFieldWithDefault(this, 5, 0.0));
+};
+
+
+/**
+ * @param {number} value
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setRegistryCalculatedQuantity = function(value) {
+  return jspb.Message.setProto3FloatField(this, 5, value);
+};
+
+
+/**
+ * optional int32 percent_margin_of_error_setting = 6;
  * @return {number}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getPercentMarginOfErrorSetting = function() {
-  return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 5, 0));
+  return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 6, 0));
 };
 
 
@@ -10888,16 +11170,16 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getPe
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setPercentMarginOfErrorSetting = function(value) {
-  return jspb.Message.setProto3IntField(this, 5, value);
+  return jspb.Message.setProto3IntField(this, 6, value);
 };
 
 
 /**
- * optional string comment = 6;
+ * optional string comment = 7;
  * @return {string}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getComment = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 6, ""));
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 7, ""));
 };
 
 
@@ -10906,7 +11188,7 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.getCo
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest} returns this
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setComment = function(value) {
-  return jspb.Message.setProto3StringField(this, 6, value);
+  return jspb.Message.setProto3StringField(this, 7, value);
 };
 
 
@@ -10916,7 +11198,33 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentRequest.prototype.setCo
  * @private {!Array<number>}
  * @const
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.repeatedFields_ = [3];
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.repeatedFields_ = [4];
+
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_[0]));
+};
 
 
 
@@ -10949,11 +11257,12 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.toOb
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
 variablesAdjustedList: jspb.Message.toObjectList(msg.getVariablesAdjustedList(),
     proto.verra.ccs.extensionSet.VariableAdjusted.toObject, includeInstance),
-comment: jspb.Message.getFieldWithDefault(msg, 4, "")
+comment: jspb.Message.getFieldWithDefault(msg, 5, "")
   };
 
   if (includeInstance) {
@@ -10996,14 +11305,18 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.deserializeBin
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setMonitoringReportId(value);
+      break;
+    case 4:
       var value = new proto.verra.ccs.extensionSet.VariableAdjusted;
       reader.readMessage(value,proto.verra.ccs.extensionSet.VariableAdjusted.deserializeBinaryFromReader);
       msg.addVariablesAdjusted(value);
       break;
-    case 4:
+    case 5:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -11036,24 +11349,31 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.seri
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getVariablesAdjustedList();
   if (f.length > 0) {
     writer.writeRepeatedMessage(
-      3,
+      4,
       f,
       proto.verra.ccs.extensionSet.VariableAdjusted.serializeBinaryToWriter
     );
@@ -11061,7 +11381,7 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.serializeBinar
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      4,
+      5,
       f
     );
   }
@@ -11082,15 +11402,33 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getP
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -11099,18 +11437,54 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getM
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
  */
-proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * repeated VariableAdjusted variables_adjusted = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_report_id = 3;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getMonitoringReportId = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
+ */
+proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setMonitoringReportId = function(value) {
+  return jspb.Message.setProto3StringField(this, 3, value);
+};
+
+
+/**
+ * repeated VariableAdjusted variables_adjusted = 4;
  * @return {!Array<!proto.verra.ccs.extensionSet.VariableAdjusted>}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getVariablesAdjustedList = function() {
   return /** @type{!Array<!proto.verra.ccs.extensionSet.VariableAdjusted>} */ (
-    jspb.Message.getRepeatedWrapperField(this, proto.verra.ccs.extensionSet.VariableAdjusted, 3));
+    jspb.Message.getRepeatedWrapperField(this, proto.verra.ccs.extensionSet.VariableAdjusted, 4));
 };
 
 
@@ -11119,7 +11493,7 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getV
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
 */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setVariablesAdjustedList = function(value) {
-  return jspb.Message.setRepeatedWrapperField(this, 3, value);
+  return jspb.Message.setRepeatedWrapperField(this, 4, value);
 };
 
 
@@ -11129,7 +11503,7 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setV
  * @return {!proto.verra.ccs.extensionSet.VariableAdjusted}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.addVariablesAdjusted = function(opt_value, opt_index) {
-  return jspb.Message.addToRepeatedWrapperField(this, 3, opt_value, proto.verra.ccs.extensionSet.VariableAdjusted, opt_index);
+  return jspb.Message.addToRepeatedWrapperField(this, 4, opt_value, proto.verra.ccs.extensionSet.VariableAdjusted, opt_index);
 };
 
 
@@ -11143,11 +11517,11 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.clea
 
 
 /**
- * optional string comment = 4;
+ * optional string comment = 5;
  * @return {string}
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getComment = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 4, ""));
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 5, ""));
 };
 
 
@@ -11156,10 +11530,36 @@ proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.getC
  * @return {!proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse} returns this
  */
 proto.verra.ccs.extensionSet.CalculationSucceedAdjustmentResponse.prototype.setComment = function(value) {
-  return jspb.Message.setProto3StringField(this, 4, value);
+  return jspb.Message.setProto3StringField(this, 5, value);
 };
 
 
+
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_[0]));
+};
 
 
 
@@ -11192,9 +11592,10 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.toOb
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
-comment: jspb.Message.getFieldWithDefault(msg, 3, "")
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
+comment: jspb.Message.getFieldWithDefault(msg, 4, "")
   };
 
   if (includeInstance) {
@@ -11237,9 +11638,13 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.deserializeBin
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setMonitoringReportId(value);
+      break;
+    case 4:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -11272,24 +11677,31 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.seri
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      3,
+      4,
       f
     );
   }
@@ -11310,15 +11722,33 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getP
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_Report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -11327,16 +11757,34 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getM
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string comment = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_Report_id = 3;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getComment = function() {
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getMonitoringReportId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
 
@@ -11345,11 +11793,55 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getC
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setComment = function(value) {
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setMonitoringReportId = function(value) {
   return jspb.Message.setProto3StringField(this, 3, value);
 };
 
 
+/**
+ * optional string comment = 4;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.getComment = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 4, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedRequest} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedRequest.prototype.setComment = function(value) {
+  return jspb.Message.setProto3StringField(this, 4, value);
+};
+
+
+
+/**
+ * Oneof group definitions for this message. Each group defines the field
+ * numbers belonging to that group. When of these fields' value is set, all
+ * other fields in the group are cleared. During deserialization, if multiple
+ * fields are encountered for a group, only the last value seen will be kept.
+ * @private {!Array<!Array<number>>}
+ * @const
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_ = [[1,2]];
+
+/**
+ * @enum {number}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.IssuanceTargetCase = {
+  ISSUANCE_TARGET_NOT_SET: 0,
+  PROCESSED_CLAIM_ID: 1,
+  CLAIM_GROUP_ID: 2
+};
+
+/**
+ * @return {proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.IssuanceTargetCase}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getIssuanceTargetCase = function() {
+  return /** @type {proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.IssuanceTargetCase} */(jspb.Message.computeOneofCase(this, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_[0]));
+};
 
 
 
@@ -11382,9 +11874,10 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.toO
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.toObject = function(includeInstance, msg) {
   var f, obj = {
-processedClaimId: jspb.Message.getFieldWithDefault(msg, 1, ""),
-monitoringReportId: jspb.Message.getFieldWithDefault(msg, 2, ""),
-comment: jspb.Message.getFieldWithDefault(msg, 3, "")
+processedClaimId: (f = jspb.Message.getField(msg, 1)) == null ? undefined : f,
+claimGroupId: (f = jspb.Message.getField(msg, 2)) == null ? undefined : f,
+monitoringReportId: jspb.Message.getFieldWithDefault(msg, 3, ""),
+comment: jspb.Message.getFieldWithDefault(msg, 4, "")
   };
 
   if (includeInstance) {
@@ -11427,9 +11920,13 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.deserializeBi
       break;
     case 2:
       var value = /** @type {string} */ (reader.readString());
-      msg.setMonitoringReportId(value);
+      msg.setClaimGroupId(value);
       break;
     case 3:
+      var value = /** @type {string} */ (reader.readString());
+      msg.setMonitoringReportId(value);
+      break;
+    case 4:
       var value = /** @type {string} */ (reader.readString());
       msg.setComment(value);
       break;
@@ -11462,24 +11959,31 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.ser
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.serializeBinaryToWriter = function(message, writer) {
   var f = undefined;
-  f = message.getProcessedClaimId();
-  if (f.length > 0) {
+  f = /** @type {string} */ (jspb.Message.getField(message, 1));
+  if (f != null) {
     writer.writeString(
       1,
+      f
+    );
+  }
+  f = /** @type {string} */ (jspb.Message.getField(message, 2));
+  if (f != null) {
+    writer.writeString(
+      2,
       f
     );
   }
   f = message.getMonitoringReportId();
   if (f.length > 0) {
     writer.writeString(
-      2,
+      3,
       f
     );
   }
   f = message.getComment();
   if (f.length > 0) {
     writer.writeString(
-      3,
+      4,
       f
     );
   }
@@ -11500,15 +12004,33 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.get
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
  */
 proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setProcessedClaimId = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string monitoring_Report_id = 2;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.clearProcessedClaimId = function() {
+  return jspb.Message.setOneofField(this, 1, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.hasProcessedClaimId = function() {
+  return jspb.Message.getField(this, 1) != null;
+};
+
+
+/**
+ * optional string claim_group_id = 2;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getMonitoringReportId = function() {
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getClaimGroupId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
 
@@ -11517,16 +12039,34 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.get
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setMonitoringReportId = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setClaimGroupId = function(value) {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_[0], value);
 };
 
 
 /**
- * optional string comment = 3;
+ * Clears the field making it undefined.
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.clearClaimGroupId = function() {
+  return jspb.Message.setOneofField(this, 2, proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.oneofGroups_[0], undefined);
+};
+
+
+/**
+ * Returns whether this field is set.
+ * @return {boolean}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.hasClaimGroupId = function() {
+  return jspb.Message.getField(this, 2) != null;
+};
+
+
+/**
+ * optional string monitoring_Report_id = 3;
  * @return {string}
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getComment = function() {
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getMonitoringReportId = function() {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
 
@@ -11535,8 +12075,26 @@ proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.get
  * @param {string} value
  * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
  */
-proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setComment = function(value) {
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setMonitoringReportId = function(value) {
   return jspb.Message.setProto3StringField(this, 3, value);
+};
+
+
+/**
+ * optional string comment = 4;
+ * @return {string}
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.getComment = function() {
+  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 4, ""));
+};
+
+
+/**
+ * @param {string} value
+ * @return {!proto.verra.ccs.extensionSet.VerificationReportInitializedResponse} returns this
+ */
+proto.verra.ccs.extensionSet.VerificationReportInitializedResponse.prototype.setComment = function(value) {
+  return jspb.Message.setProto3StringField(this, 4, value);
 };
 
 
